@@ -1,26 +1,58 @@
-# Portfolio de Borel Nghopong Lontsi
+# Borel Nghopong Lontsi
 
-Consultant junior en cybersécurité (Master 1, Nexa Digital School). Site personnel présentant mon parcours, mes expériences, mes projets techniques (CyberShield, EmmaCorp, Wi-Fi WPA2/WPA3, audit et investigation d'une intrusion, mini-SIEM, Active Directory et LDAP, Novara Shop), ma démarche en gouvernance, risques et conformité (GRC), mes compétences, mes associations et mes centres d'intérêt.
+**Consultant junior en cybersécurité et réseau**
+Supervision, détection d’incidents, durcissement et conformité.
 
-**Adresse du site :** https://borel-lontsi.github.io
+Étudiant en Master 1 Cybersécurité à Nexa Digital School. J’ai commencé mes études à Douala, au Cameroun, et je les poursuis en France.
 
-Je recherche une alternance dans le domaine de la cybersécurité et du réseau (3 semaines en entreprise et 1 semaine en cours, ou 2 semaines en entreprise et 1 semaine en cours). Je suis mobile, titulaire du permis et véhiculé : je peux me rendre sur mon lieu de travail sans difficulté, peu importe la ville.
+**Portfolio : [borel-lontsi.github.io](https://borel-lontsi.github.io)** (parcours, stages, projets avec captures, schémas et vidéo, CV à télécharger)
 
-## Contenu du dépôt
+## Ce que je fais
 
-- `index.html` : le site complet (HTML, CSS et JavaScript dans un seul fichier, sans dépendance externe)
-- `portrait.jpg` : ma photo de profil
-- `cybershield-*.webp`, `emmacorp-*.webp`, `wifi-*.webp`, `audit-*.webp` : captures d'écran extraites de mes rapports (comptes de démonstration et laboratoires uniquement)
-- `cv-borel-lontsi.pdf` : mon CV, proposé en téléchargement sur le site (remplaçable à tout moment en déposant un fichier du même nom)
-- `README.md` : cette présentation
+- **Surveiller et détecter** : mini-SIEM, Wazuh, Suricata, règles de détection personnalisées, analyse de journaux (auditd, rsyslog) et de trafic (Wireshark), réponse automatique à une attaque par force brute.
+- **Enquêter après un incident** : reconstitution d’une intrusion SSH à partir d’un journal d’authentification, preuve scellée par empreinte SHA-256.
+- **Sécuriser les accès** : comptes et droits, Active Directory, rôles séparés, VPN (OpenVPN, IPsec) et pare-feu (nftables).
+- **Durcir et auditer** : postes Windows et Linux, audit Lynis avec plan de correction, recommandations OWASP.
+- **Gouvernance, risques et conformité** : analyse de menaces, RGPD, rapports de préconisations, documentation.
 
-## Technique
+## Projets
 
-Site statique hébergé sur GitHub Pages. Il s'ouvre en thème sombre, avec un bouton pour passer au thème clair. Les rubriques se succèdent horizontalement (onglets, boutons précédent et suivant, flèches du clavier, balayage sur mobile). Il propose aussi un filtre et une recherche dans les projets, des fiches détaillées avec schémas et captures d'écran, et un formulaire qui prépare un e-mail dans la messagerie du visiteur.
+| Projet | En bref |
+| --- | --- |
+| CyberShield | Plateforme qui sécurise une application web et surveille son activité : double authentification, rôles, journal d’audit chaîné, 65 tests automatisés, analyse OWASP ZAP |
+| Laboratoire de surveillance (PFE) | Détecter une attaque par force brute, alerter sur Slack et bloquer l’attaquant automatiquement avec Wazuh, Suricata et AbuseIPDB. Vidéo de démonstration, captures, rapport en PDF |
+| Enquête sur une intrusion SSH | Audit d’un serveur Debian et analyse d’intrusion, 12 captures commentées, rapport en PDF |
+| Laboratoire EmmaCorp | Pare-feu, VPN, Suricata, protections contre le SYN flood et l’ARP spoofing, 8 captures, rapport en PDF |
+| Sécurité Wi-Fi | Protéger un réseau Wi-Fi en WPA2 puis WPA3-SAE, avec des captures qui prouvent que chaque protection est active, rapport en PDF |
+| Mini-SIEM | Projet de BTS : conception d’un mini-SIEM avec Wazuh, Suricata et Metasploitable |
+| Active Directory et LDAP | Projet fil rouge du Master 1 : laboratoire d’administration d’annuaire sous Windows Server 2025 (en cours) |
+| Novara Shop | Boutique WordPress/WooCommerce sécurisée (OWASP, RGPD), réalisée pendant mon stage chez CASANEDEN |
+| Réseau multi-agences | Supervision, gestion des accès et correctifs pendant mon stage chez Oreal-CAM, à Douala |
+| Surveillance réseau et postes | Analyse de paquets avec Wireshark et durcissement de postes Windows et Linux pendant mon stage chez TotalEnergies Cameroun |
 
-## Contact
+Le détail de chaque projet, avec captures, schémas et vidéo, est sur le [portfolio](https://borel-lontsi.github.io/#projets).
+
+## Parcours
+
+- 2026 – en cours : Master 1 Cybersécurité, Nexa Digital School
+- 2025 – 2026 : Bachelor Cybersécurité et Réseaux, ECE Paris
+- 2024 – 2025 : Licence Administration et Sécurité des Réseaux
+- 2022 – 2024 : BTS Gestion des Systèmes Informatiques, Douala
+
+Stages : CASANEDEN (Paris, 2026), Oreal-CAM (Douala, 2025), TotalEnergies Cameroun (2023 – 2024).
+
+Certification en préparation : CCNA (Cisco), examen prévu début 2027.
+
+## Outils
+
+Wazuh · Suricata · Wireshark · Nmap · nftables · OpenVPN · Active Directory · Linux (Debian, Kali) · Windows Server · Docker · Python (FastAPI) · PowerShell · Bash · SQL · Git
+
+## Format recherché
+
+Alternance en cybersécurité et réseau, à raison de 3 semaines en entreprise pour 1 en cours (2 pour 1 me convient aussi). Disponible immédiatement, permis et véhicule personnel, prêt à me déplacer peu importe la ville.
+
+## Me contacter
 
 - E-mail : borellontsi21@gmail.com
-- Téléphone : +33 6 95 50 40 93
-- LinkedIn : https://www.linkedin.com/in/borel-lontsi-2510363a6
-- GitHub : https://github.com/borel-lontsi
+- LinkedIn : [linkedin.com/in/borel-lontsi-2510363a6](https://www.linkedin.com/in/borel-lontsi-2510363a6)
+- Portfolio : [borel-lontsi.github.io](https://borel-lontsi.github.io)
